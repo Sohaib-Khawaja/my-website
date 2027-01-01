@@ -3,77 +3,97 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sohaib Khawaja | DevOps Learner</title>
+<title>Sohaib Khawaja | DevOps Engineer</title>
 <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-  body {
-    font-family: 'Segoe UI', Arial, sans-serif;
-    background: linear-gradient(135deg, #0f172a, #1e293b);
-    color: #e2e8f0;
-    min-height: 100vh;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 20px;
+    * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:'Segoe UI', Arial, sans-serif; color:#1e293b; background:#f8fafc; line-height:1.6; }
+  header {
+    background:#ffffff; border-bottom:1px solid #e2e8f0;
+    padding:18px 8%; display:flex; justify-content:space-between; align-items:center;
+    position:sticky; top:0;
   }
-  .card {
-    background: rgba(255,255,255,0.05);
-    border: 1px solid rgba(255,255,255,0.1);
-    border-radius: 20px;
-    padding: 50px 40px;
-    max-width: 560px;
-    width: 100%;
-    text-align: center;
-    box-shadow: 0 20px 50px rgba(0,0,0,0.4);
-  }
-  .avatar {
-    width: 90px; height: 90px;
-    margin: 0 auto 20px;
-    border-radius: 50%;
-    background: linear-gradient(135deg, #38bdf8, #818cf8);
-    display: flex; align-items: center; justify-content: center;
-    font-size: 36px; font-weight: bold; color: #0f172a;
-  }
-  h1 { font-size: 34px; margin-bottom: 8px; }
-  .role { color: #38bdf8; font-size: 18px; margin-bottom: 6px; }
-  .location { color: #94a3b8; margin-bottom: 26px; }
-  .skills { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 30px; }
-  .skill {
-    background: rgba(56,189,248,0.12);
-    border: 1px solid rgba(56,189,248,0.35);
-    color: #7dd3fc;
-    padding: 7px 16px;
-    border-radius: 999px;
-    font-size: 14px;
-  }
-  .btn {
-    display: inline-block;
-    background: linear-gradient(135deg, #38bdf8, #818cf8);
-    color: #0f172a;
-    font-weight: bold;
-    text-decoration: none;
-    padding: 13px 34px;
-    border-radius: 999px;
-  }
-  .footer { margin-top: 28px; color: #64748b; font-size: 13px; }
+  .logo { font-size:22px; font-weight:700; color:#0f172a; }
+  .logo span { color:#2563eb; }
+  nav a { color:#475569; text-decoration:none; margin-left:28px; font-size:15px; }
+  nav a:hover { color:#2563eb; }
+  .hero { padding:90px 8% 70px; max-width:1100px; margin:auto; }
+  .tag { color:#2563eb; font-weight:600; letter-spacing:2px; font-size:13px; text-transform:uppercase; }
+  h1 { font-size:52px; color:#0f172a; margin:14px 0; line-height:1.15; }
+  .hero p { font-size:18px; color:#475569; max-width:640px; }
+  .buttons { margin-top:32px; }
+  .btn { display:inline-block; padding:13px 30px; border-radius:8px; text-decoration:none; font-weight:600; margin-right:14px; }
+  .btn-primary { background:#2563eb; color:#ffffff; }
+  .btn-outline { border:1px solid #cbd5e1; color:#0f172a; background:#ffffff; }
+  section { padding:60px 8%; max-width:1100px; margin:auto; }
+  h2 { font-size:30px; color:#0f172a; margin-bottom:8px; }
+  .line { width:56px; height:4px; background:#2563eb; border-radius:2px; margin-bottom:34px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:20px; }
+  .box { background:#ffffff; border:1px solid #e2e8f0; border-radius:12px; padding:26px; }
+  .box h3 { color:#0f172a; margin-bottom:8px; font-size:18px; }
+  .box p { color:#64748b; font-size:15px; }
+  .project { background:#0f172a; border-radius:14px; padding:36px; color:#e2e8f0; }
+  .project h3 { color:#ffffff; font-size:22px; margin-bottom:10px; }
+  .project p { color:#94a3b8; max-width:700px; }
+  .tags { margin-top:18px; }
+  .tags span { background:rgba(37,99,235,0.25); color:#93c5fd; padding:5px 14px; border-radius:999px; font-size:13px; margin-right:8px; }
+  footer { background:#ffffff; border-top:1px solid #e2e8f0; text-align:center; padding:28px; color:#64748b; font-size:14px; }
+  @media (max-width:640px){ h1{font-size:36px;} nav{display:none;} }
 </style>
 </head>
 <body>
-  <div class="card">
-    <div class="avatar">SK</div>
-    <h1>Sohaib Khawaja</h1>
-    <p class="role">Learning DevOps &amp; Cloud</p>
-    <p class="location">Lahore, Pakistan</p>
-    <div class="skills">
-      <span class="skill">AWS EC2</span>
-      <span class="skill">Linux</span>
-      <span class="skill">Nginx</span>
-      <span class="skill">GitHub Actions</span>
-      <span class="skill">CI/CD</span>
-      <span class="skill">HTTPS</span>
-    </div>
-    <a class="btn" href="https://instagram.com/sohaib__khawaja123" target="_blank">Instagram</a>
-    <p class="footer">Deployed on AWS EC2 with an automated CI/CD pipeline</p>
+
+<header>
+  <div class="logo">Sohaib<span>.</span></div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#project">Project</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <p class="tag">DevOps &amp; Cloud</p>
+  <h1>Hi, I am Sohaib Khawaja</h1>
+  <p>I build and deploy web applications on the cloud. Based in Lahore, Pakistan, currently focused on AWS, Linux and automated deployment pipelines.</p>
+  <div class="buttons">
+    <a class="btn btn-primary" href="#project">View My Work</a>
+    <a class="btn btn-outline" href="https://instagram.com/sohaib__khawaja123" target="_blank">Instagram</a>
   </div>
+</div>
+
+<section id="about">
+  <h2>About Me</h2>
+  <div class="line"></div>
+  <p style="color:#475569; max-width:760px;">I am learning DevOps by building real things instead of only watching tutorials. This website itself is proof: it runs on an AWS EC2 server, is served by Nginx over HTTPS, and updates automatically every time I push new code to GitHub.</p>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="line"></div>
+  <div class="grid">
+    <div class="box"><h3>AWS</h3><p>EC2 instances, security groups, Elastic IP and server management.</p></div>
+    <div class="box"><h3>Linux</h3><p>Ubuntu server administration over SSH using key based authentication.</p></div>
+    <div class="box"><h3>Nginx</h3><p>Web server configuration, reverse proxy basics and HTTPS with Certbot.</p></div>
+    <div class="box"><h3>CI/CD</h3><p>GitHub Actions pipelines that deploy code to the server automatically.</p></div>
+  </div>
+</section>
+
+<section id="project">
+  <h2>Featured Project</h2>
+  <div class="line"></div>
+  <div class="project">
+    <h3>Automated Deployment Pipeline</h3>
+    <p>A complete CI/CD setup where every commit to GitHub triggers a workflow that connects to the EC2 server over SSH, pulls the latest code and publishes it live within seconds. No manual steps.</p>
+    <div class="tags">
+      <span>GitHub Actions</span><span>AWS EC2</span><span>Nginx</span><span>HTTPS</span>
+    </div>
+  </div>
+</section>
+
+<footer id="contact">
+  Sohaib Khawaja, Lahore, Pakistan. Built and deployed by me.
+</footer>
+
 </body>
 </html>
